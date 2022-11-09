@@ -21,7 +21,7 @@ From here its all about coding what you want to make, just like any file within 
 ```php
 use Gibbon\Domain\System\ModuleGateway;
 
-if (isActionAccessible($guid, $connection2, '/modules/CalDAV Calendar/obtain_calendar.php') == false) {
+if (isActionAccessible($guid, $connection2, '/modules/[your module name]/[your script name].php') == false) {
     // Access denied
     $page->addError(__('You do not have access to this action.'));
 } else {
