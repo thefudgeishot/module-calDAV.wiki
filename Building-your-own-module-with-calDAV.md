@@ -1,6 +1,7 @@
 # Building your own module
 ## Prerequisites
 * A working version of [gibbonedu/core](https://github.com/GibbonEdu/core) 
+* The latest version of [thefudgeishot/module-calDAV](https://github.com/thefudgeishot/module-calDAV)
 * Some knowledge of PHP
 * Time
 * A goal
@@ -35,4 +36,3 @@ if (isActionAccessible($guid, $connection2, '/modules/CalDAV Calendar/obtain_cal
     }
 }
 ```
-
